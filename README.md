@@ -6,7 +6,7 @@
 
 - 프로필, 위치, GitHub 링크, 이메일 복사 기능을 포함한 히어로 섹션
 - 소개와 주요 기술 스택 배지
-- 대표 작업 소개: Active Directory Information Synchronization System, Approval Workflow API
+- 대표 작업 소개: Active Directory Information Synchronization System, Approval Workflow API, Ticket Relay
 - 경력 정보와 주요 성과
 - GitHub 프로젝트 링크: Ticket-Relay, Multi-Cloud-Control, Approval-API
 - 포트폴리오 PDF 다운로드 버튼
