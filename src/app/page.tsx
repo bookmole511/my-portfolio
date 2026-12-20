@@ -14,7 +14,7 @@ const page = () => {
       <Divider/>
       <AboutMe/>
       <Divider/>
-      {/* 주요 작품 ADIS */}
+      {/* 주요 작품 ADIS, Approval-API, Ticket-Relay */}
       <FeaturedWork/>
       <Divider/>
       {/* 경험 > 경력으로 대체 */}
@@ -22,7 +22,7 @@ const page = () => {
       <Divider/>
       {/* <Education/>  */}
       {/* <Divider/> */}
-      {/* 프로젝트 프리뷰  Cloud-control ticket-relay cc */}
+      {/* 프로젝트 프리뷰  Cloud-control ticket-relay Approval-API */}
       <ProjectOverview/>
       <Divider/>
     </main>
