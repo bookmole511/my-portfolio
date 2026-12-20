@@ -22,7 +22,7 @@ const page = () => {
       <Divider/>
       {/* <Education/>  */}
       {/* <Divider/> */}
-      {/* 프로젝트 프리뷰  Cloud-control ticket-relay cc */}
+      {/* 프로젝트 프리뷰  Cloud-control ticket-relay Approval-API */}
       <ProjectOverview/>
       <Divider/>
     </main>

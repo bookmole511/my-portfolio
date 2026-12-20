@@ -44,7 +44,9 @@ const FeaturedWork = () => {
               <div key={index}>
                 <div className="group flex flex-col lg:flex-row gap-4 sm:gap-12 max-w-3xl mx-auto px-4 sm:px-7 py-11">
                   <Link 
-                    href="/" 
+                    href={value?.url || "/"}
+                    target={value?.url ? "_blank" : undefined}
+                    rel={value?.url ? "noopener noreferrer" : undefined}
                     className="overflow-hidden relative w-full lg:w-[66%] xl:w-[66%] 
                               aspect-16/10 lg:aspect-5/3 shrink-0 rounded-3xl shadow-lg"
                   >
@@ -56,7 +58,11 @@ const FeaturedWork = () => {
                     />
                   </Link>
                   <div className="flex flex-col justify-center flex-1 py-6 lg:py-10 lg:pl-4 relative z-10">
-                    <Link href="/">
+                    <Link
+                      href={value?.url || "/"}
+                      target={value?.url ? "_blank" : undefined}
+                      rel={value?.url ? "noopener noreferrer" : undefined}
+                    >
                       <h4 className="text-2xl font-semibold leading-tight mb-5 group-hover:text-primary transition-colors">
                         {value?.title}
                       </h4>

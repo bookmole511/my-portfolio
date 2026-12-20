@@ -30,6 +30,7 @@ const projectOverview = {
     caseStudies: [
         { name: "Ticket-Relay", url: "https://github.com/bookmole511/ticket-relay" },
         { name: "Multi-Cloud-Control", url: "https://github.com/bookmole511/Cloud-Control" },
+        { name: "Approval-API", url: "https://github.com/bookmole511/Approval-API" },
     ],
     sideProjects: [
         { name: "default", url: "#" },
